@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!--
+件名案：代替されるのはISではなく、設計なき営業です
+プリヘッダー：AIが効率化するのは作業です。成果を再現するには、ターゲティング・訴求・運用・データ・改善ループをつなぐRevenue OSが必要です。
+-->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>代替されるのはISではなく、設計なき営業です | Enmish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#032841; --navy2:#0a3558; --ocean:#1e5f82;
+  --teal:#3a7d6e; --green:#6cbba5; --mint:#b0d8c4;
+  --bg:#f5f7f8; --text:#1a2530; --text-2:#5a6a76; --text-3:#8a98a2;
+  --border:#e2e8ec;
+  --jp:'Noto Sans JP','Hiragino Sans',sans-serif;
+  --hn:'Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:var(--jp);color:var(--text);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+.preheader{display:none!important;visibility:hidden;opacity:0;color:transparent;height:0;width:0;max-height:0;overflow:hidden;mso-hide:all}
+.wrap{max-width:600px;margin:0 auto;background:#fff}
+
+/* HEADER */
+.hdr{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid var(--border);background:#fff}
+.hdr-label{font-family:var(--hn);font-size:10px;font-weight:600;letter-spacing:.12em;color:var(--text-3);text-transform:uppercase}
+
+/* HERO */
+.hero{background:var(--navy);padding:54px 36px 48px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;right:-80px;top:-80px;width:340px;height:340px;border-radius:50%;background:var(--green);opacity:.08;pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(108,187,165,.14);border:1px solid rgba(108,187,165,.3);color:var(--green);font-family:var(--hn);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 13px;border-radius:100px;margin-bottom:22px;position:relative;z-index:1}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--green)}
+.hero-h1{font-size:29px;font-weight:700;line-height:1.45;color:#fff;margin-bottom:22px;position:relative;z-index:1;letter-spacing:-.01em}
+.hero-h1 em{color:var(--green);font-style:normal}
+.hero-p{font-size:14px;line-height:1.85;color:rgba(255,255,255,.78);margin-bottom:16px;position:relative;z-index:1}
+.hero-p:last-of-type{margin-bottom:30px}
+.hero-p .accent{color:#fff;font-weight:700}
+.btn-primary{display:block;text-align:center;background:var(--green);color:var(--navy);font-family:var(--jp);font-weight:700;font-size:15px;text-decoration:none;padding:18px 22px;border-radius:10px;letter-spacing:.02em;position:relative;z-index:1}
+.btn-hint{text-align:center;font-size:11px;color:rgba(255,255,255,.5);margin-top:11px;position:relative;z-index:1}
+
+/* SECTION BASE */
+.body-sec{padding:46px 36px;border-bottom:1px solid var(--border)}
+.sec-label{font-family:var(--hn);font-size:10px;font-weight:600;letter-spacing:.12em;color:var(--green);text-transform:uppercase;margin-bottom:10px}
+.sec-h2{font-size:21px;font-weight:700;line-height:1.5;color:var(--navy);margin-bottom:18px}
+.body-p{font-size:14px;line-height:1.85;color:var(--text-2);margin-bottom:14px}
+.body-p:last-child{margin-bottom:0}
+.body-p strong{color:var(--navy);font-weight:700}
+
+/* FLOW */
+.flow-sec{padding:44px 36px;border-bottom:1px solid var(--border)}
+.flow-box{border-radius:12px;padding:18px 20px;text-align:center}
+.flow-box.in{background:var(--bg);border:1px solid var(--border)}
+.flow-box.ai{background:var(--navy)}
+.flow-box.out{background:rgba(108,187,165,.12);border:1px solid rgba(108,187,165,.45)}
+.flow-cap{font-family:var(--hn);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.flow-box.in .flow-cap{color:var(--text-3)}
+.flow-box.ai .flow-cap{color:var(--green)}
+.flow-box.out .flow-cap{color:var(--teal)}
+.flow-title{font-size:16px;font-weight:700;margin-bottom:5px}
+.flow-box.in .flow-title{color:var(--navy)}
+.flow-box.ai .flow-title{color:#fff}
+.flow-box.out .flow-title{color:var(--navy)}
+.flow-desc{font-size:12.5px;line-height:1.55}
+.flow-box.in .flow-desc{color:var(--text-2)}
+.flow-box.ai .flow-desc{color:rgba(255,255,255,.7)}
+.flow-box.out .flow-desc{color:var(--text-2)}
+.flow-arrow{text-align:center;color:var(--green);font-size:18px;font-weight:700;line-height:1;padding:9px 0}
+.flow-note{margin-top:24px;font-size:13.5px;line-height:1.8;color:var(--text-2);background:var(--bg);border-radius:8px;padding:16px 18px;border-left:3px solid var(--green)}
+.flow-note strong{color:var(--navy)}
+
+/* PUNCH */
+.punch{background:var(--navy);padding:48px 36px;text-align:center}
+.punch h2{font-size:23px;font-weight:700;line-height:1.55;color:#fff;letter-spacing:-.01em;margin-bottom:16px}
+.punch em{color:var(--green);font-style:normal}
+.punch p{font-size:14px;line-height:1.85;color:rgba(255,255,255,.72)}
+
+/* CHECK */
+.check-list{display:flex;flex-direction:column;gap:12px}
+.check-item{display:flex;align-items:flex-start;gap:11px;font-size:14px;line-height:1.6;color:var(--text)}
+.check-mark{width:22px;height:22px;border-radius:6px;background:var(--bg);border:1.5px solid var(--green);flex-shrink:0;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.check-note{margin-top:20px;font-size:13px;line-height:1.75;color:var(--text-2);background:var(--bg);border-radius:8px;padding:15px 17px}
+.check-note strong{color:var(--navy)}
+
+/* AI CARDS */
+.ai-grid{display:flex;flex-direction:column;gap:12px}
+.ai-card{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:20px 22px}
+.ai-card-head{display:flex;align-items:center;gap:13px;margin-bottom:10px}
+.ai-ico{width:44px;height:44px;border-radius:11px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ai-card-num{font-family:var(--hn);font-size:10px;font-weight:700;color:var(--green);letter-spacing:.1em;margin-bottom:3px}
+.ai-card-title{font-size:15px;font-weight:700;color:var(--navy);line-height:1.35}
+.ai-card-body{font-size:13px;line-height:1.7;color:var(--text-2)}
+
+/* USE CASES */
+.uc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.uc-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px 18px 16px}
+.uc-cat{display:flex;align-items:center;gap:8px;font-family:var(--hn);font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--navy);text-transform:uppercase;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+.uc-cat .bar{width:18px;height:3px;border-radius:2px;background:var(--green)}
+.uc-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.uc-list li{position:relative;padding-left:14px;font-size:12.5px;line-height:1.55;color:var(--text-2)}
+.uc-list li::before{content:'';position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%;background:var(--green)}
+
+/* REVENUE OS */
+.ros-statement{background:rgba(108,187,165,.08);border:1px solid rgba(108,187,165,.35);border-radius:10px;padding:20px 22px;margin:6px 0 20px}
+.ros-statement p{font-size:14px;line-height:1.85;color:var(--text);margin-bottom:12px}
+.ros-statement p:last-child{margin-bottom:0}
+.ros-statement strong{color:var(--navy);font-weight:700}
+.ros-statement .em{color:var(--teal);font-weight:700}
+.bpo-compare{display:flex;gap:12px;margin-top:4px}
+.bpo-box{flex:1;border-radius:10px;padding:18px 18px}
+.bpo-box.old{background:var(--bg);border:1px solid var(--border)}
+.bpo-box.new{background:var(--navy)}
+.bpo-tag{font-family:var(--hn);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.bpo-box.old .bpo-tag{color:var(--text-3)}
+.bpo-box.new .bpo-tag{color:var(--green)}
+.bpo-text{font-size:14px;font-weight:700;line-height:1.5}
+.bpo-box.old .bpo-text{color:var(--text-2)}
+.bpo-box.new .bpo-text{color:#fff}
+.bpo-box.new .bpo-text em{color:var(--green);font-style:normal}
+
+/* CTA */
+.cta-sec{background:var(--navy);padding:50px 36px;text-align:center}
+.cta-tag{font-family:var(--hn);font-size:10px;font-weight:600;letter-spacing:.14em;color:var(--green);text-transform:uppercase;margin-bottom:12px}
+.cta-h2{font-size:21px;font-weight:700;color:#fff;margin-bottom:14px;line-height:1.5}
+.cta-sub{font-size:13.5px;line-height:1.85;color:rgba(255,255,255,.7);margin-bottom:30px;text-align:left}
+.btn-white{display:block;text-align:center;background:#fff;color:var(--navy);font-family:var(--jp);font-weight:700;font-size:15px;text-decoration:none;padding:18px 22px;border-radius:10px;letter-spacing:.02em;max-width:380px;margin:0 auto}
+.cta-hint{font-size:11px;color:rgba(255,255,255,.45);margin-top:11px}
+
+/* FOOTER */
+.ftr{padding:30px 36px;text-align:center;border-top:1px solid var(--border);background:#fff}
+.ftr-name{font-size:12px;font-weight:700;color:var(--text-2);margin-bottom:8px}
+.ftr p{font-size:11px;color:var(--text-3);line-height:1.85}
+.ftr a{color:var(--text-3)}
+.ftr .ftr-links{margin-top:10px}
+.ftr .ftr-links a{margin:0 8px}
+
+/* RESPONSIVE */
+@media only screen and (max-width:600px){
+  .hero,.body-sec,.flow-sec,.punch,.cta-sec{padding-left:24px;padding-right:24px}
+  .hdr{padding-left:22px;padding-right:22px}
+  .hero-h1{font-size:25px}
+  .sec-h2{font-size:19px}
+  .punch h2{font-size:21px}
+  .uc-grid{grid-template-columns:1fr}
+  .bpo-compare{flex-direction:column}
+  .ftr{padding-left:24px;padding-right:24px}
+}
+</style>
+</head>
+<body>
+
+<div class="preheader">AIが効率化するのは作業です。成果を再現するには、ターゲティング・訴求・運用・データ・改善ループをつなぐRevenue OSが必要です。</div>
+
+<div class="wrap">
+
+  <!-- 1. HEADER -->
+  <div class="hdr">
+    <img src="data:image/png;base64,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" width="110" height="48" alt="enmish" style="display:block">
+    <span class="hdr-label">Enmish Revenue Letter</span>
+  </div>
+
+  <!-- 2. HERO -->
+  <div class="hero">
+    <span class="hero-badge"><span class="dot"></span>Revenue OS</span>
+    <h1 class="hero-h1">AIに代替されるのは、<br>インサイドセールスではなく、<br><em>設計なき営業です。</em></h1>
+    <p class="hero-p">AIが効率化するのは、リサーチ、メール文面作成、フォロー、議事録、CRM入力、リスト作成といった<span class="accent">作業</span>です。しかし、作業が速くなることと、営業成果が再現されることは違います。</p>
+    <p class="hero-p">成果が出た理由を説明できない。失注した理由が、次の施策に反映されていない。CRM/SFAに履歴は残っているのに、営業プロセスが健全かどうか判断できない。</p>
+    <p class="hero-p">それでは、営業成果は再現できません。</p>
+    <a href="#" class="btn-primary">30分で営業OSの改善余地を診断する →</a>
+    <p class="btn-hint">オンライン・30分・費用なし</p>
+  </div>
+
+  <!-- 3. FLOW -->
+  <div class="flow-sec">
+    <div class="flow-box in">
+      <div class="flow-cap">記録</div>
+      <div class="flow-title">活動ログ</div>
+      <div class="flow-desc">架電・メール・商談ログ・失注理由</div>
+    </div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-box ai">
+      <div class="flow-cap">AI分析</div>
+      <div class="flow-title">構造化と整理</div>
+      <div class="flow-desc">傾向・要因・優先度を整理</div>
+    </div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-box out">
+      <div class="flow-cap">打ち手</div>
+      <div class="flow-title">次の一手</div>
+      <div class="flow-desc">優先リード・訴求・次アクション</div>
+    </div>
+    <p class="flow-note">営業ログは、残すだけでは意味がありません。<strong>成果や失注の要因を説明でき、次の施策に反映できて初めて</strong>、営業組織の資産になります。</p>
+  </div>
+
+  <!-- 4. PUNCH -->
+  <div class="punch">
+    <h2>結果を出す組織は、<br>記録を<em>「打ち手」</em>に変えている。</h2>
+    <p>課題は、担当者の努力不足ではありません。<br>ログから打ち手を生み出す仕組みがあるかどうかです。</p>
+  </div>
+
+  <!-- 5. CHECK -->
+  <div class="body-sec">
+    <div class="sec-label">Check</div>
+    <h2 class="sec-h2">こんな状態、ありませんか？</h2>
+    <div class="check-list">
+      <div class="check-item"><div class="check-mark"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>成果が出た理由を、ターゲット・訴求・タイミング別に説明できない</div>
+      <div class="check-item"><div class="check-mark"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>失注理由が入力されているが、次の施策に反映されていない</div>
+      <div class="check-item"><div class="check-mark"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>CRM/SFAに履歴はあるが、営業プロセスの健全性を判断できない</div>
+      <div class="check-item"><div class="check-mark"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>商談化の基準やFSへの引き渡し条件が、担当者ごとにばらついている</div>
+      <div class="check-item"><div class="check-mark"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>AIツールを入れても、業務フローや判断基準が設計されていない</div>
+    </div>
+    <div class="check-note">2つ以上当てはまるなら、課題は活動量ではなく、<strong>営業成果を再現するための設計</strong>にあります。</div>
+  </div>
+
+  <!-- 6. WHAT AI DOES -->
+  <div class="body-sec">
+    <div class="sec-label">What AI Does</div>
+    <h2 class="sec-h2">AIで、営業ログをRevenue OSに変える。</h2>
+    <div class="ai-grid">
+      <div class="ai-card">
+        <div class="ai-card-head">
+          <div class="ai-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <div>
+            <div class="ai-card-num">01</div>
+            <div class="ai-card-title">原因を説明できる状態にする</div>
+          </div>
+        </div>
+        <div class="ai-card-body">ターゲット・訴求・接触タイミング・反応データを分解し、成果や停滞の要因を整理します。</div>
+      </div>
+      <div class="ai-card">
+        <div class="ai-card-head">
+          <div class="ai-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+          <div>
+            <div class="ai-card-num">02</div>
+            <div class="ai-card-title">勝ち筋を再現できる状態にする</div>
+          </div>
+        </div>
+        <div class="ai-card-body">成果につながった活動を、スクリプト・メール・CRM項目・ナレッジに反映します。</div>
+      </div>
+      <div class="ai-card">
+        <div class="ai-card-head">
+          <div class="ai-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6cbba5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><polyline points="3 3 3 6 6 6"/></svg></div>
+          <div>
+            <div class="ai-card-num">03</div>
+            <div class="ai-card-title">改善が回る状態にする</div>
+          </div>
+        </div>
+        <div class="ai-card-body">受注・失注・商談化率・反応データをもとに、次の対象・訴求・フォローを更新します。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. USE CASES -->
+  <div class="body-sec">
+    <div class="sec-label">Use Cases</div>
+    <h2 class="sec-h2">営業活動を、改善可能な資産に変える。</h2>
+    <div class="uc-grid">
+      <div class="uc-card">
+        <div class="uc-cat"><span class="bar"></span>Targeting</div>
+        <ul class="uc-list">
+          <li>ターゲット企業の定義</li>
+          <li>業界・企業群ごとの優先順位付け</li>
+          <li>法人データの整理・名寄せ</li>
+        </ul>
+      </div>
+      <div class="uc-card">
+        <div class="uc-cat"><span class="bar"></span>Messaging</div>
+        <ul class="uc-list">
+          <li>課題別の訴求設計</li>
+          <li>メール・架電スクリプトの改善</li>
+          <li>反応データに基づく文面更新</li>
+        </ul>
+      </div>
+      <div class="uc-card">
+        <div class="uc-cat"><span class="bar"></span>Operation</div>
+        <ul class="uc-list">
+          <li>架電・メール・商談ログの構造化</li>
+          <li>CRM/SFA入力項目の整理</li>
+          <li>FSへの引き渡し基準の設計</li>
+        </ul>
+      </div>
+      <div class="uc-card">
+        <div class="uc-cat"><span class="bar"></span>Feedback Loop</div>
+        <ul class="uc-list">
+          <li>失注理由の分類・分析</li>
+          <li>勝ちパターン抽出</li>
+          <li>週次レポート・Slack通知</li>
+          <li>次アクションの整理</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. REVENUE OS -->
+  <div class="body-sec">
+    <div class="sec-label">Revenue OS</div>
+    <h2 class="sec-h2">Enmishが実装するのは、<br>単なるAIツールではありません。</h2>
+    <div class="ros-statement">
+      <p>AIは、インサイドセールスを代替するものではありません。代替されるのは、<strong>設計されていない作業、記録されない活動、改善につながらないオペレーション</strong>です。</p>
+      <p>Enmishが実装するのは、単なるAIツールでも、単なる営業代行でもありません。<span class="em">人、AI、データ、業務プロセスをつなぎ、営業成果が再現されるRevenue OS</span>です。</p>
+    </div>
+    <div class="bpo-compare">
+      <div class="bpo-box old">
+        <div class="bpo-tag">Traditional BPO</div>
+        <div class="bpo-text">従来型BPOは、<br>業務を代行する。</div>
+      </div>
+      <div class="bpo-box new">
+        <div class="bpo-tag">Enmish BPO</div>
+        <div class="bpo-text">EnmishのBPOは、<br><em>業務を資産化する。</em></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. CTA -->
+  <div class="cta-sec">
+    <div class="cta-tag">Free Consultation</div>
+    <h2 class="cta-h2">まずは30分で、<br>営業プロセスのどこを設計し直すべきかを整理しませんか？</h2>
+    <p class="cta-sub">現状のターゲティング、訴求、活動ログ、CRM/SFA運用、失注理由、FSへの引き渡し基準をもとに、AIで効率化すべき作業と、人が設計すべき判断領域を切り分けます。</p>
+    <a href="#" class="btn-white">30分で営業OSの改善余地を診断する →</a>
+    <p class="cta-hint">オンライン・30分・費用なし</p>
+  </div>
+
+  <!-- 10. FOOTER -->
+  <div class="ftr">
+    <p class="ftr-name">株式会社エンミッシュ</p>
+    <p>〒000-0000 東京都〇〇区〇〇 0-0-0<br><a href="https://enmish.co.jp">https://enmish.co.jp</a>｜<a href="mailto:hkawakami@enmish.co.jp">hkawakami@enmish.co.jp</a></p>
+    <p class="ftr-links"><a href="#">配信停止はこちら</a></p>
+  </div>
+
+</div>
+</body>
+</html>
